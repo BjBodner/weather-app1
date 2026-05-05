@@ -1,0 +1,6 @@
+{
+  "name": "מזג אוויר בירושלים",
+  "description": "אפליקציה פשוטה המציגה את מצב מזג האוויר הנוכחי בירושלים בעזרת OpenWeather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
